@@ -1,0 +1,24 @@
+{
+  "name": "npeek",
+  "version": "0.1.0",
+  "author": "Giliam Verheide",
+  "license": "MIT",
+  "description": "Interactive macOS terminal UI for inspecting running Node.js processes",
+  "type": "commonjs",
+  "bin": {
+    "npeek": "./bin/npeek.js"
+  },
+  "scripts": {
+    "start": "node ./bin/npeek.js",
+    "check": "node --check ./bin/npeek.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin"
+  ],
+  "files": [
+    "bin/"
+  ]
+}
